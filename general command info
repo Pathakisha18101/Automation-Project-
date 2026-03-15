@@ -1,0 +1,27 @@
+yeh cmd m :
+java -jar jenkins.war --httpPort=9090
+and fir chrome m yeh type kero : http://localhost:9090
+
+
+---------------------------------------------------------------------------------
+
+Default run (project normally run karna) : pytest -v -s
+
+Specific browser run karna (Chrome / Firefox / Webkit):
+pytest --browser=firefox
+pytest --browser=chromium
+pytest --browser=webkit
+
+Headless mode run karna: pytest --browser=firefox --headless
+
+
+HTML report generate karna : pytest --html=reports/report.html --self-contained-html
+
+
+Parallel testing run karna: pytest -n auto
+
+
+Full professional command (real project style) : pytest -v -s -n auto --browser=firefox --html=reports/report.html --self-contained-html
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+docker commands
